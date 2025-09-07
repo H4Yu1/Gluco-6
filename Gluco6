@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gluco6 - Natural Blood Sugar Support Supplement | Official Site</title>
+    <meta name="description" content="Gluco6 is a scientifically-formulated natural supplement that helps support healthy blood sugar levels, increase energy, and reduce sugar cravings.">
+    <style>
+        :root {
+            --primary: #2E7D32;
+            --secondary: #43A047;
+            --accent: #FFC107;
+            --dark: #1B5E20;
+            --light: #E8F5E9;
+            --gray: #f5f5f5;
+            --text: #333333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--secondary);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 60px 0;
+            position: relative;
+        }
+        
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+        
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #333;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--primary);
+            font-size: 2.2rem;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        /* Ingredients Section */
+        .ingredients {
+            padding: 80px 0;
+        }
+        
+        .ingredient {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            margin-bottom: 40px;
+            gap: 30px;
+        }
+        
+        .ingredient:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        
+        .ingredient-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .ingredient-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 0;
+            background-color: var(--gray);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        /* Pricing Section */
+        .pricing {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .pricing-options {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 10px;
+            padding: 40px 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            flex: 1;
+            min-width: 280px;
+            max-width: 350px;
+            border: 2px solid #eee;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .popular {
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: 15px;
+            right: -30px;
+            background: var(--primary);
+            color: white;
+            padding: 5px 30px;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin: 20px 0;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            color: #777;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+        
+        .accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .accordion-item {
+            margin-bottom: 15px;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .accordion-header {
+            background: white;
+            padding: 20px;
+            cursor: pointer;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .accordion-content {
+            background: white;
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .accordion-content.active {
+            max-height: 300px;
+            padding: 20px;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 50px 0 20px;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .popular {
+                transform: scale(1);
+            }
+        }
+        
+        /* 2025 Design Trends */
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .micro-interactions {
+            transition: all 0.3s ease;
+        }
+        
+        .micro-interactions:hover {
+            transform: translateY(-3px);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Gluco<span>6</span></a>
+            <nav>
+                <a href="#benefits">Benefits</a>
+                <a href="#ingredients">Ingredients</a>
+                <a href="#testimonials">Results</a>
+                <a href="#pricing">Buy Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Support Healthy Blood Sugar Levels Naturally</h1>
+                <p>Gluco6 is a scientifically-formulated supplement that helps maintain healthy glucose metabolism, increase energy, and reduce sugar cravings.</p>
+                <a href="https://468493zlv51afky2ympe9pdm26.hop.clickbank.net" class="btn">Get Started Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://via.placeholder.com/400x400/f5f5f5/2E7D32?text=Gluco6+Bottle" alt="Gluco6 Supplement Bottle" width="400" class="floating-element">
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title">How Gluco6 Can Help You</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">📉</div>
+                    <h3>Balanced Blood Sugar</h3>
+                    <p>Maintain healthy glucose levels throughout the day with our powerful natural formula.</p>
+                </div>
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Sustained Energy</h3>
+                    <p>Say goodbye to energy crashes and fatigue with stabilized blood sugar levels.</p>
+                </div>
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">🍬</div>
+                    <h3>Reduced Cravings</h3>
+                    <p>Natural ingredients help control sugar cravings and support healthier eating habits.</p>
+                </div>
+                <div class="benefit-card micro-interactions">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Overall Wellness</h3>
+                    <p>Support cardiovascular health and overall metabolic function with regular use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section class="ingredients" id="ingredients">
+        <div class="container">
+            <h2 class="section-title">Scientifically-Backed Ingredients</h2>
+            
+            <div class="ingredient">
+                <div class="ingredient-info">
+                    <h3 class="gradient-text">Berberine</h3>
+                    <p>Clinical studies show that berberine can help support healthy blood sugar levels by activating AMPK, an enzyme that regulates metabolism.</p>
+                    <p>It works similarly to some diabetic medications but is completely natural with fewer side effects.</p>
+                </div>
+                <div class="ingredient-image">
+                    <img src="https://via.placeholder.com/300x300/e8f5e9/2E7D32?text=Berberine" alt="Berberine" width="300">
+                </div>
+            </div>
+            
+            <div class="ingredient">
+                <div class="ingredient-info">
+                    <h3 class="gradient-text">Cinnamon Bark Extract</h3>
+                    <p>Cinnamon has been shown to mimic insulin's effects and help transport glucose into cells for energy production.</p>
+                    <p>It also helps slow carbohydrate breakdown in the digestive tract, reducing post-meal blood sugar spikes.</p>
+                </div>
+                <div class="ingredient-image">
+                    <img src="https://via.placeholder.com/300x300/e8f5e9/2E7D32?text=Cinnamon" alt="Cinnamon Bark Extract" width="300">
+                </div>
+            </div>
+            
+            <div class="ingredient">
+                <div class="ingredient-info">
+                    <h3 class="gradient-text">Chromium Picolinate</h3>
+                    <p>Chromium is an essential trace mineral that enhances insulin receptor sensitivity, helping your body use insulin more effectively.</p>
+                    <p>Studies show it can help reduce fasting blood glucose levels and improve HbA1c values.</p>
+                </div>
+                <div class="ingredient-image">
+                    <img src="https://via.placeholder.com/300x300/e8f5e9/2E7D32?text=Chromium" alt="Chromium Picolinate" width="300">
+                </div>
+            </div>
+            
+            <div class="ingredient">
+                <div class="ingredient-info">
+                    <h3 class="gradient-text">Alpha-Lipoic Acid</h3>
+                    <p>This powerful antioxidant helps reduce oxidative stress associated with high blood sugar levels.</p>
+                    <p>It also improves insulin sensitivity and may help alleviate symptoms of diabetic neuropathy.</p>
+                </div>
+                <div class="ingredient-image">
+                    <img src="https://via.placeholder.com/300x300/e8f5e9/2E7D32?text=ALA" alt="Alpha-Lipoic Acid" width="300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Real People, Real Results</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card micro-interactions">
+                    <div class="testimonial-text">
+                        "My fasting blood sugar was consistently over 130. After 3 months of Gluco6, it's now in the 90-100 range. I've also lost 15 pounds without changing my diet drastically!"
+                    </div>
+                    <div class="testimonial-author">- Michael T., age 58</div>
+                </div>
+                
+                <div class="testimonial-card micro-interactions">
+                    <div class="testimonial-text">
+                        "I've tried several supplements, but Gluco6 is the first that actually made a noticeable difference. My energy levels are stable throughout the day, and I don't experience those afternoon crashes anymore."
+                    </div>
+                    <div class="testimonial-author">- Sarah J., age 52</div>
+                </div>
+                
+                <div class="testimonial-card micro-interactions">
+                    <div class="testimonial-text">
+                        "As a prediabetic, I was worried about progressing to full diabetes. My doctor recommended lifestyle changes and Gluco6. In 2 months, my A1C dropped from 6.2 to 5.6. I'm thrilled with these results!"
+                    </div>
+                    <div class="testimonial-author">- Robert L., age 61</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Package</h2>
+            <p>Select the option that works best for your health journey</p>
+            
+            <div class="pricing-options">
+                <div class="pricing-card micro-interactions">
+                    <h3>1 Bottle</h3>
+                    <div class="price">$69<span>/bottle</span></div>
+                    <p>30-day supply</p>
+                    <ul>
+                        <li>Free Shipping</li>
+                        <li>Money Back Guarantee</li>
+                    </ul>
+                    <a href="https://468493zlv51afky2ympe9pdm26.hop.clickbank.net" class="btn">Order Now</a>
+                </div>
+                
+                <div class="pricing-card popular micro-interactions">
+                    <div class="popular-badge">BEST VALUE</div>
+                    <h3>3 Bottles</h3>
+                    <div class="price">$59<span>/bottle</span></div>
+                    <p>90-day supply</p>
+                    <ul>
+                        <li>Free Shipping</li>
+                        <li>Money Back Guarantee</li>
+                        <li>Free eBook Guide</li>
+                    </ul>
+                    <a href="https://468493zlv51afky2ympe9pdm26.hop.clickbank.net" class="btn">Order Now</a>
+                </div>
+                
+                <div class="pricing-card micro-interactions">
+                    <h3>6 Bottles</h3>
+                    <div class="price">$49<span>/bottle</span></div>
+                    <p>180-day supply</p>
+                    <ul>
+                        <li>Free Shipping</li>
+                        <li>Money Back Guarantee</li>
+                        <li>Free eBook Guide</li>
+                        <li>Priority Support</li>
+                    </ul>
+                    <a href="https://468493zlv51afky2ympe9pdm26.hop.clickbank.net" class="btn">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        How quickly will I see results with Gluco6?
+                        <span>+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Most users report noticing positive changes within the first 2-3 weeks of consistent use. However, optimal results are typically seen after 2-3 months of regular use as your body regulates blood sugar levels naturally.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        Is Gluco6 safe to use with prescription medications?
+                        <span>+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>While Gluco6 is made from natural ingredients, we always recommend consulting with your healthcare provider before starting any new supplement, especially if you're currently taking medication for diabetes or other health conditions.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        How should I take Gluco6?
+                        <span>+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>The recommended dosage is two capsules daily with a meal. For best results, take consistently at the same time each day and maintain a balanced diet and healthy lifestyle.</p>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        What is your return policy?
+                        <span>+</span>
+                    </div>
+                    <div class="accordion-content">
+                        <p>We offer a 60-day money-back guarantee. If you're not satisfied with your results, simply return the bottles (even if empty) for a full refund, no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="hero" style="padding: 60px 0;">
+        <div class="container" style="text-align: center;">
+            <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Take Control of Your Health Today</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto;">Join thousands of satisfied customers who have transformed their health with Gluco6</p>
+            <a href="https://468493zlv51afky2ympe9pdm26.hop.clickbank.net" class="btn">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Gluco6</h3>
+                    <p>Natural blood sugar support supplement formulated with scientifically-backed ingredients for optimal results.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#benefits" style="color: white;">Benefits</a></p>
+                    <p><a href="#ingredients" style="color: white;">Ingredients</a></p>
+                    <p><a href="#testimonials" style="color: white;">Testimonials</a></p>
+                    <p><a href="#faq" style="color: white;">FAQ</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: support@gluco6.com</p>
+                    <p>Phone: 1-800-123-4567</p>
+                    <p>Hours: Mon-Fri, 9am-5pm EST</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gluco6. All rights reserved. | <a href="#" style="color: white;">Privacy Policy</a> | <a href="#" style="color: white;">Terms of Service</a></p>
+                <p><em>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</em></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Accordion functionality
+        function toggleAccordion(element) {
+            const content = element.nextElementSibling;
+            const plusMinus = element.querySelector('span');
+            
+            if (content.classList.contains('active')) {
+                content.classList.remove('active');
+                plusMinus.textContent = '+';
+            } else {
+                content.classList.add('active');
+                plusMinus.textContent = '-';
+            }
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.micro-interactions');
+            
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect();
+                
+                // If element is in viewport
+                if(position.top < window.innerHeight - 100) {
+                    element.style.opacity = 1;
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+        
+        // Set initial state for animated elements
+        document.querySelectorAll('.micro-interactions').forEach(element => {
+            element.style.opacity = 0;
+            element.style.transform = 'translateY(20px)';
+            element.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        });
+        
+        // Listen for scroll events
+        window.addEventListener('scroll', animateOnScroll);
+        // Initial call
+        animateOnScroll();
+    </script>
+</body>
+</html>
